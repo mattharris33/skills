@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>MPK Groovebox</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="audio-overlay" class="hidden">
+    <div class="overlay-inner">Click anywhere to enable audio</div>
+  </div>
+
+  <div id="midi-banner" class="banner hidden"></div>
+
+  <header class="status-bar">
+    <div class="status-left">MPK GROOVEBOX v0.1</div>
+    <div class="status-center">
+      <span id="midi-dot" class="dot dot-red"></span>
+      <span id="midi-status">No MIDI device found</span>
+    </div>
+    <div class="status-right">Drag WAV/MP3 onto pads or keys to load samples</div>
+  </header>
+
+  <main class="device">
+    <!-- TOP ROW: Arpeggiator block | Pads | Display | Knobs -->
+    <section class="top-row">
+      <div class="panel arp-panel">
+        <div class="panel-title">ARPEGGIATOR</div>
+        <div class="arp-buttons">
+          <div class="mini-btn">ARP</div>
+          <div class="mini-btn">LATCH</div>
+          <div class="mini-btn">TAP</div>
+          <div class="mini-btn">NOTE REPEAT</div>
+          <div class="mini-btn">FULL LEVEL</div>
+          <div class="mini-btn">OCT &lt;</div>
+          <div class="mini-btn">OCT &gt;</div>
+          <div class="mini-btn">PROG CHANGE</div>
+        </div>
+      </div>
+
+      <div class="panel pads-panel">
+        <div class="panel-title">PADS</div>
+        <div id="pads" class="pads-grid"></div>
+      </div>
+
+      <div class="panel display-panel">
+        <div class="panel-title">DISPLAY</div>
+        <div class="display-screen">
+          <div id="display-line1" class="display-line">MPK MINI</div>
+          <div id="display-line2" class="display-line">READY</div>
+        </div>
+      </div>
+
+      <div class="panel knobs-panel">
+        <div class="panel-title">KNOBS</div>
+        <div id="knobs" class="knobs-grid"></div>
+      </div>
+    </section>
+
+    <!-- BOTTOM ROW: Logo | Keys -->
+    <section class="bottom-row">
+      <div class="logo-panel">
+        <div class="brand">AKAI</div>
+        <div class="brand-sub">PROFESSIONAL</div>
+        <div class="model">MPK MINI</div>
+      </div>
+      <div id="keyboard" class="keyboard"></div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div>Default pads: kick · snare · hihat_closed · hihat_open · clap · tom_lo · tom_mid · crash</div>
+    <div>Keys play piano_c4 chromatically (MIDI 48–72)</div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
