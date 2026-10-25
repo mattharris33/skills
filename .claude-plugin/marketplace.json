@@ -1,0 +1,11 @@
+{
+  "name": "mattharris33-skills",
+  "owner": { "name": "Matt Harris" },
+  "plugins": [
+    {
+      "name": "braindump",
+      "source": "./plugins/braindump",
+      "description": "Turn a rambling transcript or voice dump into a new project brief and tasks filed into existing projects."
+    }
+  ]
+}

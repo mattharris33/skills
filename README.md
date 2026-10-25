@@ -26,3 +26,14 @@ These skills help you write, refactor, and fix code.
 ## Writing Skills
 
 - **write-a-skill** — Create new skills with proper structure, progressive disclosure, and bundled resources.
+
+## Plugins
+
+- **braindump** — Turn a rambling transcript or voice dump into a new project brief and tasks filed into existing projects. Install in Claude Code:
+
+  ```
+  /plugin marketplace add mattharris33/skills
+  /plugin install braindump@mattharris33-skills
+  ```
+
+  Then run `/braindump` with a pasted transcript or a path to a transcript file.
